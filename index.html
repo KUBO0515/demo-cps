@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>POS実績（デモモック / split）</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <div class="crumb" id="crumb">TOP</div>
+        <div class="title" id="pageTitle">TOP（Hub）</div>
+      </div>
+      <div class="topbarRight">
+        <a class="topLink" id="topLink" href="#/top" style="display:none;">← TOPへ戻る</a>
+        <button class="btn ghost" id="themeBtn" title="テーマ切替">☀️ ライト</button>
+        <button class="btn ghost" id="helpBtn">仕様メモ</button>
+        <div class="chip"><span class="dot"></span><span>demo.user</span></div>
+      </div>
+    </header>
+
+    <main class="content">
+      <div class="pageGrid" id="pageGrid">
+        <aside class="tools" id="tools"></aside>
+        <section class="view" id="view"></section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="backdrop" data-close="1"></div>
+    <div class="panel" role="dialog" aria-modal="true">
+      <div class="pHead">
+        <div style="font-weight:900;">仕様メモ</div>
+        <button class="btn ghost" data-close="1">✕</button>
+      </div>
+      <div class="pBody" id="modalBody"></div>
+      <div class="pFoot">
+        <button class="btn" data-close="1">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- no bundler / no modules: script load order matters -->
+  <script src="./assets/utils.js"></script>
+  <script src="./assets/storage.js"></script>
+  <script src="./assets/InitialStores202512.js"></script>
+  <script src="./assets/InitialGroups202512.js"></script>
+  <script src="./assets/seed.js"></script>
+  <script src="./assets/theme.js"></script>
+  <script src="./assets/ui.js"></script>
+
+  <script src="./assets/pages/top.js"></script>
+  <script src="./assets/pages/placeholder.js"></script>
+  <script src="./assets/pages/discount.js"></script>
+  <script src="./assets/pages/ranking.js"></script>
+  <script src="./assets/pages/master.js"></script>
+  <script src="./assets/pages/souhan.js"></script>
+  <script src="./assets/pages/life.js"></script>
+  <script src="./assets/pages/plus1.js"></script>
+  <script src="./assets/pages/network.js"></script>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
